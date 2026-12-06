@@ -372,7 +372,7 @@ export default function Home() {
               className="pointer-events-none absolute left-1/2 top-1/2 -z-10 h-[190%] w-[130%] -translate-x-1/2 -translate-y-1/2"
               style={{
                 background:
-                  "radial-gradient(ellipse at center, rgba(18,21,13,0.72) 0%, rgba(18,21,13,0.45) 45%, rgba(18,21,13,0) 72%)",
+                  "radial-gradient(ellipse at center, rgba(18,21,13,0.56) 0%, rgba(18,21,13,0.32) 48%, rgba(18,21,13,0) 74%)",
               }}
             />
             <h1 className="max-w-4xl text-[38px] font-medium leading-[1.04] tracking-[-0.035em] text-cream [text-wrap:balance] sm:text-[46px] md:text-[58px]">
@@ -471,7 +471,7 @@ export default function Home() {
         {/* SECTION 2 – THE COLLECTION: editorial index */}
         <section
           id="collection"
-          className="relative w-full border-t border-olive-800/70 bg-olive-850/94 px-5 py-24 text-cream sm:px-8 md:py-32 lg:px-10"
+          className="relative w-full border-t border-olive-800/70 bg-olive-900/58 px-5 py-24 text-cream sm:px-8 md:py-32 lg:px-10"
         >
           <div className="mx-auto w-full max-w-[1280px]">
             <div className="grid grid-cols-1 gap-x-12 gap-y-16 lg:grid-cols-12">
@@ -553,7 +553,7 @@ export default function Home() {
                           <span className="mt-2.5 block text-[24px] font-medium leading-tight tracking-[-0.025em] text-cream transition-colors duration-200 group-hover:text-olive-200 md:text-[30px]">
                             {category.title}
                           </span>
-                          <span className="mt-3 block max-w-[46ch] text-[14px] font-normal leading-[1.6] text-sand/70">
+                          <span className="mt-3 block max-w-[46ch] text-[14px] font-normal leading-[1.6] text-sand/85">
                             {category.detail}
                           </span>
                         </span>
@@ -573,7 +573,7 @@ export default function Home() {
         {/* SECTION 3 – THE ESSENTIALS: staggered mosaic */}
         <section
           id="essentials"
-          className="relative w-full border-t border-olive-800/70 bg-olive-800/92 px-5 py-24 text-cream sm:px-8 md:py-32 lg:px-10"
+          className="relative w-full border-t border-olive-800/70 bg-olive-900/52 px-5 py-24 text-cream sm:px-8 md:py-32 lg:px-10"
         >
           <div className="mx-auto w-full max-w-[1280px]">
             <div className="grid grid-cols-12 gap-4 md:gap-5">
@@ -627,7 +627,7 @@ export default function Home() {
                   </h3>
                   <p
                     data-field
-                    className="mt-3 text-[13.5px] font-normal leading-[1.6] text-sand/70"
+                    className="mt-3 text-[13.5px] font-normal leading-[1.6] text-sand/85"
                   >
                     {ESSENTIALS_CATEGORIES[0].detail}
                   </p>
@@ -654,7 +654,7 @@ export default function Home() {
                 </h3>
                 <p
                   data-field
-                  className="relative mt-3 text-[13px] font-normal leading-[1.6] text-sand/70"
+                  className="relative mt-3 text-[13px] font-normal leading-[1.6] text-sand/85"
                 >
                   {ESSENTIALS_CATEGORIES[1].detail}
                 </p>
@@ -680,7 +680,7 @@ export default function Home() {
                 </h3>
                 <p
                   data-field
-                  className="relative mt-3 text-[13px] font-normal leading-[1.6] text-sand/70"
+                  className="relative mt-3 text-[13px] font-normal leading-[1.6] text-sand/85"
                 >
                   {ESSENTIALS_CATEGORIES[2].detail}
                 </p>
@@ -707,7 +707,7 @@ export default function Home() {
                   </h3>
                   <p
                     data-field
-                    className="mt-2.5 max-w-[58ch] text-[13.5px] font-normal leading-[1.6] text-sand/70"
+                    className="mt-2.5 max-w-[58ch] text-[13.5px] font-normal leading-[1.6] text-sand/85"
                   >
                     {ESSENTIALS_CATEGORIES[3].detail}
                   </p>
@@ -730,7 +730,7 @@ export default function Home() {
         {/* SECTION 4 – THE CRAFTSMANSHIP: pinned statement + chapters */}
         <section
           id="craftsmanship"
-          className="relative w-full border-t border-olive-800/70 bg-olive-900/94 text-cream"
+          className="relative w-full border-t border-olive-800/70 bg-olive-900/52 text-cream"
         >
           <div data-sticky-track className="relative h-[200vh]">
             <div className="sticky top-0 flex h-screen items-center justify-center px-5 sm:px-8 lg:px-10">
@@ -792,7 +792,7 @@ export default function Home() {
                     </h3>
                     <p
                       data-field
-                      className="mt-4 max-w-[58ch] text-[14.5px] font-normal leading-[1.65] text-sand/75"
+                      className="mt-4 max-w-[58ch] text-[14.5px] font-normal leading-[1.65] text-sand/85"
                     >
                       {highlight.description}
                     </p>
@@ -806,7 +806,7 @@ export default function Home() {
         {/* SECTION 5 – YOUR EXPERIENCE */}
         <section
           id="experience"
-          className="relative w-full border-t border-olive-800/70 bg-olive-850/94 px-5 py-24 text-cream sm:px-8 md:py-32 lg:px-10"
+          className="relative w-full border-t border-olive-800/70 bg-olive-900/58 px-5 py-24 text-cream sm:px-8 md:py-32 lg:px-10"
         >
           <div className="mx-auto w-full max-w-4xl text-center">
             <Eyebrow index="05" label="Your Experience" centered />
@@ -845,12 +845,12 @@ export default function Home() {
           </div>
         </section>
 
-        <footer className="w-full border-t border-olive-800/70 bg-olive-900/94 px-5 py-8 text-cream sm:px-8 lg:px-10">
+        <footer className="w-full border-t border-olive-800/70 bg-olive-950/72 px-5 py-8 text-cream sm:px-8 lg:px-10">
           <div className="mx-auto flex max-w-[1280px] flex-col items-center justify-between gap-4 sm:flex-row">
             <span className="text-[16px] font-bold tracking-[-0.03em] text-cream">
               ATELIER
             </span>
-            <div className="flex flex-wrap items-center justify-center gap-6 text-[13px] text-sand/70">
+            <div className="flex flex-wrap items-center justify-center gap-6 text-[13px] text-sand/85">
               {NAV_ITEMS.map((item) => (
                 <button
                   key={item.key}
@@ -962,7 +962,7 @@ export default function Home() {
                       ? "Contact Us"
                       : "Book an Appointment"}
                 </h2>
-                <p className="mt-1 text-[14px] text-sand/75">
+                <p className="mt-1 text-[14px] text-sand/85">
                   {modalMode === "store"
                     ? "Private fitting lounge and tailoring studio."
                     : "Personalized menswear consultation around your preferences."}
