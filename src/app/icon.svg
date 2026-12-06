@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32" role="img" aria-label="ATELIER">
+  <rect width="32" height="32" rx="7" fill="#28301e"/>
+  <path d="M16 6.2 24.9 25.8h-4L16 14.9l-4.9 10.9h-4z" fill="#f4f1e6"/>
+  <rect x="11.6" y="19.1" width="8.8" height="2.7" fill="#f4f1e6"/>
+</svg>
