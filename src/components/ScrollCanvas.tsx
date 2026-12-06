@@ -155,7 +155,15 @@ export default function ScrollCanvas() {
       style={{ zIndex: 0 }}
     >
       <canvas ref={canvasRef} className="block w-screen h-screen" />
-      <div className="absolute inset-0 bg-black/35" />
+      <div className="absolute inset-0 bg-olive-500/60 mix-blend-color" />
+      <div className="absolute inset-0 bg-olive-700/25 mix-blend-multiply" />
+      <div
+        className="absolute inset-0"
+        style={{
+          background:
+            "linear-gradient(180deg, rgba(18,21,13,0.42) 0%, rgba(26,31,19,0.6) 45%, rgba(18,21,13,0.86) 100%)",
+        }}
+      />
     </div>
   );
 }
